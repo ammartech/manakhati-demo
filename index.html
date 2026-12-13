@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مناخاتي | Manakhati Demo</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="lite.css"><script src="lite.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="./"><img src="mark.svg" width="40" height="40" alt=""><strong>مناخاتي · Manakhati</strong></a><button id="language" type="button">English</button></header>
+<main>
+<section class="hero">
+<div class="eyebrow" id="eyebrow">استكشف مناخاتي</div>
+<h1 id="headline">نافذتك على الطقس.</h1>
+<p id="intro">عرض مختصر للطقس الحالي وتوقعات الأيام القادمة. شاهد الفيديو لاستكشاف إمكانيات المشروع الكامل.</p>
+<a class="button" href="demo.html" id="watch">شاهد عرض المشروع الكامل</a>
+<img class="hero-icon" src="demo/manakhati-social-icon.png" alt="" width="250" height="250">
+</section>
+<section class="weather" aria-labelledby="weather-title">
+<h2 id="weather-title">الطقس الأساسي</h2>
+<form id="search-form"><label for="city" id="city-label">اسم المدينة</label><div class="search"><input id="city" name="city" value="Damietta" required maxlength="80"><button id="search-button">ابحث</button></div></form>
+<p id="status" role="status" aria-live="polite"></p>
+<div id="readings"></div><div id="forecast" class="days"></div>
+<p class="source"><a href="https://open-meteo.com/" target="_blank" rel="noopener">Weather data · Open-Meteo · CC BY 4.0</a></p>
+</section>
+<section class="video"><a href="demo.html"><img src="demo/poster.svg" alt="Watch the Manakhati walkthrough"></a></section>
+<section class="contact"><h2 id="contact-title">عن المشروع والتواصل</h2><p id="about">طوّر عمار البدويهي مناخاتي لاستكشاف الطقس وتحليل بيانات المناخ. تواصل لطلب مراجعة النسخة الكاملة والكود الخاص.</p><a href="https://www.linkedin.com/in/ammar-elbedwehy2000" target="_blank" rel="noopener">LinkedIn · Ammar Elbedweihy ↗</a></section>
+<footer><p id="privacy">المدينة التي تبحث عنها تُرسل إلى Open-Meteo لجلب الطقس. يُحفظ اختيار اللغة فقط في متصفحك.</p><p>© 2026 Ammar Elbedweihy · <a href="README.md">Credits &amp; permissions</a></p></footer>
+</main>
+</body></html>

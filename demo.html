@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manakhati · Project walkthrough</title>
+<link rel="icon" href="demo/icon.svg">
+<style>
+body{background:#092737;color:#eefefa;font:1rem system-ui;margin:0}
+main{width:min(900px,92%);margin:4rem auto}
+video{width:100%;border-radius:16px;background:#061e2b}a{color:#90eed9} [hidden]{display:none}
+</style>
+<main>
+<a href="index.html">Manakhati home</a>
+<h1>Project walkthrough</h1>
+<video id="walkthrough" controls playsinline preload="metadata" poster="demo/poster.svg"></video>
+<p id="video-status">Add your walkthrough as <code>demo/manakhati-demo.mp4</code> to enable playback.</p>
+<a href="index.html">Try the weather demo</a>
+</main>
+<script>
+const video=document.getElementById('walkthrough');
+const status=document.getElementById('video-status');
+video.addEventListener('loadedmetadata',()=>{status.hidden=true;});
+video.addEventListener('error',()=>{status.hidden=false;});
+video.src='demo/manakhati-demo.mp4';
+</script>
+</html>
