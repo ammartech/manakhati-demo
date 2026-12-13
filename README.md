@@ -2,38 +2,79 @@
 
 <img src="demo/manakhati-social-icon.png" width="92" alt="Manakhati icon">
 
-A compact weather demo by Ammar Elbedweihy.
+A weather demonstration developed by **Ammar Elbedweihy**.
 
-Search for a city to explore current temperature, humidity, wind and a five-day temperature forecast. The interface supports Arabic and English.
+Search for a city to view its current temperature, relative humidity, wind speed and five-day temperature forecast. The demo supports Arabic and English.
+
+🌐 **[Open the live demo](https://ammartech.github.io/manakhati-demo/)**
 
 ## Project walkthrough
 
-[![Watch the full project](demo/poster.svg)](demo.html)
+[![Watch the full Manakhati walkthrough](demo/poster.svg)](https://ammartech.github.io/manakhati-demo/demo.html)
 
-[Play the walkthrough](demo.html)
+▶ **[Watch the project video](https://ammartech.github.io/manakhati-demo/demo.html)**
 
-Place your recording at `demo/manakhati-demo.mp4` to enable the video player. The recording presents the complete project, including its climate analytics and temperature model comparisons.
+The walkthrough presents the full project, including climate analytics, interactive visualizations and temperature model comparisons.
 
-## Full implementation
+## Full implementation and access
 
-Contact [Ammar Elbedweihy on LinkedIn](https://www.linkedin.com/in/ammar-elbedwehy2000) to request a review of the full implementation and private source.
+The complete implementation is maintained in a private repository. Access may be granted individually for recruitment, technical review or a proposed collaboration.
 
-## Run and publish
+To request access, send your GitHub username and a brief explanation of your interest.
 
-Run `python3 -m http.server 8000` in this folder for local preview.
+- [Contact Ammar on LinkedIn](https://www.linkedin.com/in/ammar-elbedwehy2000)
+- [Visit the GitHub profile](https://github.com/ammartech)
 
-For GitHub Pages, upload this folder’s contents, including `.nojekyll`, into the root of the main branch. Select main and /(root) in Settings → Pages.
+Access to the private repository is provided for the agreed review purpose. Any permission to reuse or redistribute the original code must be agreed separately in writing.
 
-If an earlier edition containing advanced source has already been published, create a fresh public repository for this demo and make the previous repository private. Replacing the working files in an existing repository preserves its earlier Git history. Keep the complete project in a private repository and invite reviewers individually.
+## Using the demo
+
+1. Open the [website](https://ammartech.github.io/manakhati-demo/).
+2. Enter a city name and select **Search**.
+3. Explore the current conditions and five-day forecast.
+4. Use the language button to switch between Arabic and English.
+
+Live readings require an internet connection and depend on the availability of external weather services.
 
 ## Privacy
 
-City queries and coordinates are sent directly to Open-Meteo. The browser saves only the selected interface language. Video playback loads the recording from this site.
+City searches are sent to Open-Meteo’s geocoding service. The selected city’s coordinates are then sent to its weather service.
 
-## Copyright and attribution
+This demo saves your selected interface language in your browser. The video player loads the project recording from this website.
 
-© 2026 Ammar Elbedweihy. All rights reserved in the original code and documentation, except as otherwise stated. Contact the author for permission to reuse, modify or redistribute original project material, subject to applicable law and GitHub’s terms.
+GitHub Pages and external services process requests according to their own policies.
 
-Weather data are provided by [Open-Meteo](https://open-meteo.com/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). API access is subject to the provider’s terms. IBM Plex fonts retain the SIL Open Font License included in the fonts folder. Third-party materials retain their original licenses.
+- [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+- [Open-Meteo Privacy Policy](https://open-meteo.com/en/privacy)
 
-Forecasts are model estimates. Consult official meteorological agencies for weather warnings.
+## Terms of use
+
+You may browse the public demonstration and view the project walkthrough.
+
+The weather readings are model estimates and may change. Use official meteorological agencies and emergency services for warnings and safety-critical decisions.
+
+The application is provided “as is,” without warranties of accuracy, continuous availability or fitness for a particular purpose, to the extent permitted by applicable law.
+
+External services may introduce outages, usage limits or changes to their terms.
+
+## Copyright and permissions
+
+© 2026 Ammar Elbedweihy. All rights reserved in the original project code and documentation, except where otherwise stated.
+
+Reuse, modification, redistribution or commercial use of original project material requires prior written permission, except as permitted by applicable law or GitHub’s terms.
+
+Third-party components and datasets retain their respective licenses. Permissions granted by those licenses remain applicable.
+
+For licensing, collaboration or source-code inquiries, contact [Ammar Elbedweihy on LinkedIn](https://www.linkedin.com/in/ammar-elbedwehy2000).
+
+## Data and third-party attribution
+
+- Weather data are provided by [Open-Meteo](https://open-meteo.com/) under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+- API access is subject to [Open-Meteo’s terms](https://open-meteo.com/en/terms).
+- IBM Plex fonts are distributed under the SIL Open Font License. Applicable notices are included with the font files.
+
+## Author and contact
+
+**Ammar Elbedweihy**
+
+[LinkedIn](https://www.linkedin.com/in/ammar-elbedwehy2000) · [GitHub](https://github.com/ammartech) · [Live demo](https://ammartech.github.io/manakhati-demo/)
